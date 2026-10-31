@@ -1,9 +1,10 @@
 import { useState } from 'react';
 import { useNavigate } from 'react-router-dom';
-import { MapPin, Sparkles, Phone, ShieldCheck, ArrowRight } from 'lucide-react';
+import { MapPin, Sparkles, Phone, ShieldCheck, ArrowRight, Calendar } from 'lucide-react';
 import { SEO, Breadcrumbs, BreadcrumbJsonLd } from '@/components/SEO';
 import { ServiceCard } from '@/components/ServiceCard';
 import { business, services, locations, serviceLocationPath } from '@/data/business';
+import { openBookingModal } from '@/components/BookingModal';
 
 export default function Services() {
   const navigate = useNavigate();
@@ -25,8 +26,8 @@ export default function Services() {
   return (
     <>
       <SEO
-        title={`Appliance Repair Services in San Diego | ${business.name}`}
-        description="Browse appliance repair services offered by HighTech Appliance Repair in the San Diego area, including refrigerator, washer, dryer, dishwasher, and oven repair."
+        title={`Appliance Repair Services | ${business.name}`}
+        description="Comprehensive appliance repair services across Greater San Diego, CA. Fast diagnostics and repairs for refrigerators, washers, dryers, dishwashers, and ovens."
         canonicalPath="/services"
       />
       <BreadcrumbJsonLd items={crumbs} />
@@ -118,8 +119,7 @@ export default function Services() {
             Need Same-Day Appliance Troubleshooting?
           </h2>
           <p className="mx-auto mt-3 max-w-2xl text-slate-400">
-            Speak directly with our San Diego dispatch team. We’ll verify your appliance brand, model,
-            and schedule a qualified technician for your area.
+            Speak directly with our San Diego dispatch desk or schedule a technician online. Diagnostic fee waived with any completed repair.
           </p>
           <div className="mt-6 flex flex-col justify-center gap-4 sm:flex-row">
             <a
@@ -129,6 +129,14 @@ export default function Services() {
               <Phone className="h-5 w-5" />
               Call {business.phoneDisplay}
             </a>
+            <button
+              type="button"
+              onClick={() => openBookingModal()}
+              className="inline-flex items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 px-7 py-3.5 text-base font-semibold text-white shadow-lg shadow-emerald-500/20 hover:from-emerald-500 hover:to-teal-400"
+            >
+              <Calendar className="h-5 w-5" />
+              <span>Book Online</span>
+            </button>
           </div>
         </div>
       </section>

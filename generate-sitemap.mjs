@@ -26,15 +26,29 @@ const locations = [
   'encinitas-ca'
 ];
 
+const guideSlugs = [
+  'why-is-my-refrigerator-not-cooling',
+  'refrigerator-leaking-water',
+  'refrigerator-repair-cost-san-diego',
+  'why-is-my-washing-machine-not-spinning',
+  'dryer-not-heating',
+  'dishwasher-not-draining-water',
+  'oven-not-heating-properly',
+  'refrigerator-repair-or-replace',
+  'how-often-should-you-clean-refrigerator-coils',
+  'refrigerator-making-loud-noise',
+];
+
 const domain = 'https://www.refrigeratorrepair.pro';
 const today = new Date().toISOString().split('T')[0];
 
 const urls = [];
 
-// 1. Core pages
+// 1. Core pages (7)
 urls.push({ loc: `${domain}/`, priority: '1.0', changefreq: 'daily' });
 urls.push({ loc: `${domain}/services`, priority: '0.9', changefreq: 'weekly' });
 urls.push({ loc: `${domain}/service-areas`, priority: '0.9', changefreq: 'weekly' });
+urls.push({ loc: `${domain}/guides`, priority: '0.8', changefreq: 'weekly' });
 urls.push({ loc: `${domain}/about`, priority: '0.7', changefreq: 'monthly' });
 urls.push({ loc: `${domain}/reviews`, priority: '0.7', changefreq: 'weekly' });
 urls.push({ loc: `${domain}/contact`, priority: '0.8', changefreq: 'monthly' });
@@ -54,6 +68,11 @@ for (const s of services) {
   for (const l of locations) {
     urls.push({ loc: `${domain}/${s}-${l}`, priority: '0.75', changefreq: 'weekly' });
   }
+}
+
+// 5. 10 Repair Guides
+for (const g of guideSlugs) {
+  urls.push({ loc: `${domain}/guides/${g}`, priority: '0.70', changefreq: 'monthly' });
 }
 
 let xml = '<?xml version="1.0" encoding="UTF-8"?>\n';

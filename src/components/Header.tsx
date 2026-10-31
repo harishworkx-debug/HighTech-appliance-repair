@@ -9,8 +9,10 @@ import {
   Menu,
   X,
   Sparkles,
+  Calendar,
 } from 'lucide-react';
 import { business, services, locations, serviceLocationPath } from '@/data/business';
+import { openBookingModal } from '@/components/BookingModal';
 
 export function CallButton({
   label = `Call ${business.phoneDisplay}`,
@@ -266,9 +268,17 @@ export function Header() {
           </Link>
         </nav>
 
-        {/* CTA Button and Mobile Menu Toggle */}
-        <div className="flex items-center gap-2.5">
-          <CallButton label="Call Now" className="!px-4 !py-2 text-sm" />
+        {/* CTA Buttons and Mobile Menu Toggle */}
+        <div className="flex items-center gap-2 sm:gap-2.5">
+          <button
+            type="button"
+            onClick={() => openBookingModal()}
+            className="hidden sm:inline-flex items-center gap-1.5 rounded-xl border border-sky-400/40 bg-sky-500/10 px-3.5 py-2 text-xs sm:text-sm font-semibold text-sky-300 hover:bg-sky-500/20 hover:border-sky-400 transition-colors"
+          >
+            <Calendar className="h-4 w-4" />
+            <span>Book Online</span>
+          </button>
+          <CallButton label="Call Now" className="!px-3.5 sm:!px-4 !py-2 text-xs sm:text-sm" />
 
           {/* Mobile Menu Button */}
           <button
@@ -390,6 +400,28 @@ export function Header() {
             >
               Contact
             </Link>
+
+            {/* Mobile CTAs */}
+            <div className="pt-4 border-t border-white/10 space-y-2">
+              <button
+                type="button"
+                onClick={() => {
+                  setMobileMenuOpen(false);
+                  openBookingModal();
+                }}
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-emerald-600 to-teal-500 py-3 text-sm font-bold text-white shadow-md shadow-emerald-500/20"
+              >
+                <Calendar className="h-4 w-4" />
+                <span>Schedule Diagnostic Online</span>
+              </button>
+              <a
+                href={business.phoneHref}
+                className="flex w-full items-center justify-center gap-2 rounded-xl bg-sky-500 py-3 text-sm font-bold text-white shadow-md shadow-sky-500/20"
+              >
+                <Phone className="h-4 w-4" />
+                <span>Call {business.phoneDisplay}</span>
+              </a>
+            </div>
           </nav>
         </div>
       )}

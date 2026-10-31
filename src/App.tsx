@@ -3,6 +3,8 @@ import { Layout } from '@/components/Layout';
 import Home from '@/pages/Home';
 import Services from '@/pages/Services';
 import ServiceAreas from '@/pages/ServiceAreas';
+import Guides from '@/pages/Guides';
+import GuideDetail from '@/pages/GuideDetail';
 import About from '@/pages/About';
 import Reviews from '@/pages/Reviews';
 import Contact from '@/pages/Contact';
@@ -19,6 +21,8 @@ const router = createBrowserRouter([
       { path: 'services/:slug', element: <DynamicRoute /> },
       { path: 'service-areas', element: <ServiceAreas /> },
       { path: 'service-areas/:slug', element: <DynamicRoute /> },
+      { path: 'guides', element: <Guides /> },
+      { path: 'guides/:slug', element: <GuideDetail /> },
       { path: 'about', element: <About /> },
       { path: 'reviews', element: <Reviews /> },
       { path: 'contact', element: <Contact /> },

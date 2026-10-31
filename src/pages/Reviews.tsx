@@ -49,8 +49,8 @@ export default function Reviews() {
   return (
     <>
       <SEO
-        title={`Customer Reviews (4.5 Stars) | ${business.name} San Diego`}
-        description={`Read verified Google Maps reviews for ${business.name}. Rated 4.5 stars across 35 authentic reviews for refrigerator, washer, dryer, and oven repair in San Diego.`}
+        title={`Appliance Repair Reviews San Diego | ${business.name}`}
+        description={`Read verified customer reviews for HighTech Appliance Repair. Rated 4.5 stars across 35 authentic Google reviews for refrigerator, washer, dryer, and oven repair in San Diego.`}
         canonicalPath="/reviews"
       />
       <BreadcrumbJsonLd items={crumbs} />

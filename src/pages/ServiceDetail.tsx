@@ -7,6 +7,12 @@ import {
   HelpCircle,
   ArrowRight,
   MapPin,
+  ShieldCheck,
+  CheckCircle2,
+  Cpu,
+  BadgePercent,
+  Clock,
+  Award,
 } from 'lucide-react';
 import {
   SEO,
@@ -19,6 +25,7 @@ import {
   getService,
   getServicesRelated,
   locations,
+  serviceLocationPath,
 } from '@/data/business';
 import { ScrollToTop } from '@/components/ScrollToTop';
 
@@ -45,7 +52,7 @@ export default function ServiceDetail() {
       <BreadcrumbJsonLd items={crumbs} />
       <Breadcrumbs items={crumbs} />
 
-      {/* Hero */}
+      {/* Hero Section - Pure Service Intent */}
       <section className="relative overflow-hidden">
         <div className="absolute inset-0">
           <img
@@ -56,23 +63,86 @@ export default function ServiceDetail() {
           <div className="absolute inset-0 bg-gradient-to-r from-[#070f1f] via-[#070f1f]/90 to-[#070f1f]/40" />
         </div>
         <div className="relative mx-auto max-w-6xl px-4 py-16 sm:py-20">
-          <div className="max-w-2xl">
-            <h1 className="text-4xl font-extrabold text-white sm:text-5xl">
-              {service.name} in San Diego
+          <div className="max-w-3xl">
+            <span className="inline-flex items-center gap-2 rounded-full border border-sky-500/30 bg-sky-500/10 px-4 py-1.5 text-xs font-semibold uppercase tracking-wider text-sky-300">
+              <ShieldCheck className="h-4 w-4" />
+              Specialized Appliance Diagnostics
+            </span>
+            <h1 className="mt-4 text-4xl font-extrabold text-white sm:text-5xl">
+              {service.name} Services & Diagnostics
             </h1>
-            <p className="mt-5 text-lg text-slate-300">{service.intro}</p>
+            <p className="mt-5 text-lg text-slate-300 leading-relaxed">
+              {service.intro}
+            </p>
             <div className="mt-7 flex flex-col gap-3 sm:flex-row">
               <CallButton
-                label={`Call for ${service.name}`}
+                label={`Schedule ${service.name}`}
                 className="!px-7 !py-4"
               />
-              <Link
-                to="/service-areas"
+              <a
+                href="#local-areas"
                 className="inline-flex items-center justify-center gap-2 rounded-lg border border-white/20 px-6 py-4 font-semibold text-white transition-colors hover:border-sky-400 hover:bg-white/5"
               >
-                Check Service Areas
+                Find Local Service Area
                 <ArrowRight className="h-5 w-5" aria-hidden="true" />
-              </Link>
+              </a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Trust Highlights Bar */}
+      <section className="border-b border-white/10 bg-slate-900/90 py-5">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="grid grid-cols-2 gap-4 sm:grid-cols-4">
+            <div className="flex items-center gap-2.5">
+              <ShieldCheck className="h-5 w-5 text-emerald-400 shrink-0" />
+              <div>
+                <p className="text-xs font-bold text-white">90-Day Warranty</p>
+                <p className="text-[11px] text-slate-400">Parts & Labor Covered</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-2.5">
+              <BadgePercent className="h-5 w-5 text-sky-400 shrink-0" />
+              <div>
+                <p className="text-xs font-bold text-white">Diagnostic Fee Waived</p>
+                <p className="text-[11px] text-slate-400">With completed repair</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-2.5">
+              <Award className="h-5 w-5 text-sky-400 shrink-0" />
+              <div>
+                <p className="text-xs font-bold text-white">Licensed & Insured</p>
+                <p className="text-[11px] text-slate-400">CA BHGS Registered</p>
+              </div>
+            </div>
+            <div className="flex items-center gap-2.5">
+              <Clock className="h-5 w-5 text-sky-400 shrink-0" />
+              <div>
+                <p className="text-xs font-bold text-white">Same-Day Service</p>
+                <p className="text-[11px] text-slate-400">Direct mobile dispatch</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* Brand Coverage Bar */}
+      <section className="border-b border-white/10 bg-slate-900/80 py-6">
+        <div className="mx-auto max-w-6xl px-4">
+          <div className="flex flex-col items-center gap-3 md:flex-row md:justify-between">
+            <span className="text-xs font-semibold uppercase tracking-wider text-slate-400">
+              Brands Serviced for {service.name}:
+            </span>
+            <div className="flex flex-wrap items-center justify-center gap-2 sm:gap-3">
+              {service.brandCoverage.map((brand) => (
+                <span
+                  key={brand}
+                  className="rounded-lg border border-white/10 bg-slate-800/80 px-3 py-1 text-xs font-medium text-slate-300"
+                >
+                  {brand}
+                </span>
+              ))}
             </div>
           </div>
         </div>
@@ -85,7 +155,7 @@ export default function ServiceDetail() {
             <section>
               <h2 className="flex items-center gap-2 text-2xl font-bold text-white">
                 <AlertTriangle className="h-6 w-6 text-sky-400" aria-hidden="true" />
-                Common Symptoms
+                Common Symptoms Requiring {service.name}
               </h2>
               <ul className="mt-5 grid grid-cols-1 gap-3 sm:grid-cols-2">
                 {service.symptoms.map((s) => (
@@ -99,11 +169,81 @@ export default function ServiceDetail() {
               </ul>
             </section>
 
+            {/* Urgent Booking Intent Problem Section */}
+            {service.bookingKeywords && service.bookingKeywords.length > 0 && (
+              <section className="rounded-2xl border border-sky-500/20 bg-gradient-to-br from-slate-900 via-[#0a1628] to-slate-900 p-6">
+                <div className="flex items-center gap-2 text-sky-400">
+                  <ShieldCheck className="h-5 w-5" />
+                  <span className="text-xs font-semibold uppercase tracking-wider">
+                    Immediate Diagnostic Signals
+                  </span>
+                </div>
+                <h3 className="mt-2 text-xl font-bold text-white">
+                  Common Failure Modes Requiring Prompt {service.name}
+                </h3>
+                <p className="mt-2 text-sm text-slate-300">
+                  If your household unit is exhibiting any of these primary failure indicators, our technicians provide direct telephone dispatch and on-site testing:
+                </p>
+                <div className="mt-4 flex flex-wrap gap-2.5">
+                  {service.bookingKeywords.map((kw) => (
+                    <span
+                      key={kw}
+                      className="rounded-lg border border-sky-500/30 bg-sky-500/10 px-3 py-1.5 text-xs font-semibold text-sky-300 capitalize"
+                    >
+                      {kw}
+                    </span>
+                  ))}
+                </div>
+              </section>
+            )}
+
+            {/* Component Focus & Diagnostic Scope */}
+            <section>
+              <h2 className="flex items-center gap-2 text-2xl font-bold text-white">
+                <Cpu className="h-6 w-6 text-sky-400" aria-hidden="true" />
+                Key Components Tested & Replaced
+              </h2>
+              <p className="mt-2 text-sm text-slate-400">
+                Our technicians test each critical subsystem before recommending component replacement:
+              </p>
+              <div className="mt-4 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {service.componentFocus.map((comp) => (
+                  <div
+                    key={comp}
+                    className="flex items-center gap-3 rounded-xl border border-white/10 bg-slate-900/60 p-4 text-sm font-medium text-slate-200"
+                  >
+                    <CheckCircle2 className="h-4 w-4 shrink-0 text-sky-400" />
+                    <span>{comp}</span>
+                  </div>
+                ))}
+              </div>
+            </section>
+
+            {/* Appliance Configurations Serviced */}
+            {service.applianceTypes && service.applianceTypes.length > 0 && (
+              <section className="rounded-2xl border border-white/10 bg-slate-900/60 p-6">
+                <h2 className="text-xl font-bold text-white">
+                  {service.name} Configurations We Service
+                </h2>
+                <div className="mt-4 grid grid-cols-1 gap-2.5 sm:grid-cols-2">
+                  {service.applianceTypes.map((type) => (
+                    <div
+                      key={type}
+                      className="flex items-center gap-2.5 rounded-lg border border-white/10 bg-slate-800/60 px-3.5 py-2.5 text-xs font-medium text-slate-200"
+                    >
+                      <CheckCircle2 className="h-4 w-4 shrink-0 text-sky-400" />
+                      <span>{type}</span>
+                    </div>
+                  ))}
+                </div>
+              </section>
+            )}
+
             {/* Causes */}
             <section>
               <h2 className="flex items-center gap-2 text-2xl font-bold text-white">
                 <Info className="h-6 w-6 text-sky-400" aria-hidden="true" />
-                Possible Causes
+                Possible Causes & Failure Modes
               </h2>
               <ul className="mt-5 space-y-3">
                 {service.causes.map((c) => (
@@ -125,7 +265,7 @@ export default function ServiceDetail() {
             <section>
               <h2 className="flex items-center gap-2 text-2xl font-bold text-white">
                 <Wrench className="h-6 w-6 text-sky-400" aria-hidden="true" />
-                The Repair Process
+                Our Repair & Diagnostic Process
               </h2>
               <ol className="mt-5 space-y-4">
                 {service.process.map((p, i) => (
@@ -142,10 +282,43 @@ export default function ServiceDetail() {
               </ol>
             </section>
 
+            {/* Dedicated Local Service Hub Section */}
+            <section id="local-areas" className="scroll-mt-24 rounded-2xl border border-sky-500/30 bg-gradient-to-br from-slate-900 via-[#0a1628] to-slate-900 p-6 sm:p-8">
+              <span className="inline-flex items-center gap-1.5 rounded-full bg-sky-500/10 px-3 py-1 text-xs font-semibold text-sky-400 border border-sky-500/20">
+                <MapPin className="h-3.5 w-3.5" />
+                Local Service Pages
+              </span>
+              <h2 className="mt-3 text-2xl font-bold text-white">
+                Find {service.name} Near You
+              </h2>
+              <p className="mt-2 text-sm text-slate-300">
+                Select your city below for localized service details, neighborhood arrival times, and area-specific repair guides:
+              </p>
+              <div className="mt-6 grid grid-cols-1 gap-3 sm:grid-cols-2">
+                {locations.map((loc) => (
+                  <Link
+                    key={loc.slug}
+                    to={serviceLocationPath(service.slug, loc.slug)}
+                    className="group flex items-center justify-between rounded-xl border border-white/10 bg-slate-800/60 p-4 transition-all hover:border-sky-400 hover:bg-slate-800"
+                  >
+                    <div>
+                      <p className="font-semibold text-white group-hover:text-sky-300">
+                        {service.name} in {loc.name}
+                      </p>
+                      <p className="text-xs text-slate-400">
+                        Serving {loc.zipCodes.slice(0, 3).join(', ')} & more
+                      </p>
+                    </div>
+                    <ArrowRight className="h-4 w-4 text-slate-400 group-hover:translate-x-1 group-hover:text-sky-400 transition-transform" />
+                  </Link>
+                ))}
+              </div>
+            </section>
+
             {/* Considerations */}
             <section>
               <h2 className="text-2xl font-bold text-white">
-                Things to Keep in Mind
+                Troubleshooting & Care Tips
               </h2>
               <ul className="mt-5 space-y-3">
                 {service.considerations.map((c) => (
@@ -167,7 +340,7 @@ export default function ServiceDetail() {
             <section>
               <h2 className="flex items-center gap-2 text-2xl font-bold text-white">
                 <HelpCircle className="h-6 w-6 text-sky-400" aria-hidden="true" />
-                {service.name} FAQs
+                {service.name} Technical FAQs
               </h2>
               <div className="mt-5 space-y-4">
                 {service.faqs.map((f) => (
@@ -193,14 +366,14 @@ export default function ServiceDetail() {
           {/* Sidebar */}
           <aside className="space-y-6">
             <div className="sticky top-24 rounded-2xl border border-white/10 bg-gradient-to-br from-slate-900 to-[#0a1628] p-6">
-              <p className="text-sm text-slate-400">Need help now?</p>
+              <p className="text-sm text-slate-400">Direct Phone Dispatch</p>
               <p className="mt-1 text-2xl font-extrabold text-white">
                 {service.name}
               </p>
-              <p className="mt-1 text-sm text-slate-400">
-                Call to describe the symptom and check availability.
+              <p className="mt-2 text-sm text-slate-400">
+                Call our certified team to describe the symptom and get immediate schedule options.
               </p>
-              <div className="mt-4">
+              <div className="mt-5">
                 <CallButton
                   label={`Call ${business.phoneDisplay}`}
                   className="w-full"
@@ -231,12 +404,15 @@ export default function ServiceDetail() {
             )}
 
             <div className="rounded-2xl border border-white/10 bg-slate-900/60 p-6">
-              <h3 className="font-bold text-white">Service Areas</h3>
+              <h3 className="font-bold text-white">Service Locations</h3>
+              <p className="mt-1 text-xs text-slate-400">
+                Explore local guides and neighborhood dispatch:
+              </p>
               <ul className="mt-3 space-y-2 text-sm">
-                {locations.slice(0, 6).map((l) => (
+                {locations.map((l) => (
                   <li key={l.slug}>
                     <Link
-                      to={`/${service.slug}-${l.slug}`}
+                      to={serviceLocationPath(service.slug, l.slug)}
                       className="inline-flex items-center gap-1.5 text-slate-300 hover:text-sky-400"
                     >
                       <MapPin
