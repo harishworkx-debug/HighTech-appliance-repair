@@ -48,8 +48,8 @@ export default function Home() {
   return (
     <>
       <SEO
-        title={`Appliance Repair San Diego | ${business.name}`}
-        description={`San Diego appliance repair specialists. EPA 608 Universal Certified & CA BHGS registered technicians. Refrigerator, washer, dryer, dishwasher, & oven repair. Direct dispatch: ${business.phoneDisplay}.`}
+        title={`Appliance Repair San Diego, CA | ${business.name}`}
+        description={`Reliable appliance repair in San Diego, CA. EPA 608 Universal Certified & CA BHGS registered technicians for refrigerator, washer, dryer, dishwasher, & oven repair. Call ${business.phoneDisplay}.`}
         canonicalPath="/"
       />
       <LocalBusinessJsonLd />
@@ -80,11 +80,15 @@ export default function Home() {
             </div>
 
             <h1 className="mt-5 text-4xl font-extrabold leading-tight text-white sm:text-5xl lg:text-6xl tracking-tight">
-              Appliance Repair in{' '}
+              Reliable Appliance Repair in{' '}
               <span className="bg-gradient-to-r from-sky-400 to-cyan-300 bg-clip-text text-transparent">
-                San Diego
+                San Diego, CA
               </span>
             </h1>
+
+            <p className="mt-3 text-base sm:text-lg font-semibold text-sky-300">
+              Refrigerator, Washer, Dryer, Oven &amp; Dishwasher Repair
+            </p>
 
             <p className="mt-5 text-lg text-slate-300 leading-relaxed">
               Searching for trusted <strong>appliance repair in San Diego</strong> or certified <strong>appliance repair near me</strong>? When your refrigerator stops cooling, washer refuses to drain, or oven won’t heat, {business.name} provides direct telephone diagnostic dispatch, transparent flat-rate pricing, and certified same-day repair across San Diego and surrounding communities.

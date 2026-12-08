@@ -52,6 +52,7 @@ urls.push({ loc: `${domain}/guides`, priority: '0.8', changefreq: 'weekly' });
 urls.push({ loc: `${domain}/about`, priority: '0.7', changefreq: 'monthly' });
 urls.push({ loc: `${domain}/reviews`, priority: '0.7', changefreq: 'weekly' });
 urls.push({ loc: `${domain}/contact`, priority: '0.8', changefreq: 'monthly' });
+urls.push({ loc: `${domain}/commercial-appliance-repair-san-diego`, priority: '0.85', changefreq: 'weekly' });
 
 // 2. 10 Service Pages
 for (const s of services) {
