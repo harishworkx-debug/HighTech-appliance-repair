@@ -232,7 +232,7 @@ export function BookingModal() {
                     required
                     value={phone}
                     onChange={(e) => setPhone(e.target.value)}
-                    placeholder="(913) 000-0000"
+                    placeholder="(858) 000-0000"
                     className="mt-1.5 w-full rounded-xl border border-white/10 bg-slate-900/90 px-3.5 py-2.5 text-sm text-white placeholder-slate-500 focus:border-sky-400 focus:outline-none"
                   />
                 </div>

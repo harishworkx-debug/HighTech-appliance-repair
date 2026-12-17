@@ -1,8 +1,8 @@
 export const business = {
   name: 'HighTech Appliance Repair',
   category: 'Appliance Repair Service',
-  phoneDisplay: '(913) 585-8044',
-  phoneHref: 'tel:+19135858044',
+  phoneDisplay: '(858) 399-8033',
+  phoneHref: 'tel:+18583998033',
   website: 'https://www.refrigeratorrepair.pro/',
   mapsLink: 'https://maps.app.goo.gl/1rruyxb3cTS9sTwk8',
   mapsEmbed:
@@ -127,7 +127,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Refrigerator Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Expert residential refrigerator repair and cooling diagnostics. Fast troubleshooting for warm fridges, compressor failure, ice buildup, and leaks. Call (913) 585-8044.',
+      'Expert residential refrigerator repair and cooling diagnostics. Fast troubleshooting for warm fridges, compressor failure, ice buildup, and leaks. Call (858) 399-8033.',
     intro:
       'A refrigerator that stops cooling can quickly become an urgent household emergency. HighTech Appliance Repair delivers comprehensive diagnostic evaluations and repairs for residential refrigeration systems — troubleshooting compressor failures, cooling inconsistencies, noisy fan motors, and defrost cycle breakdowns.',
     componentFocus: [
@@ -216,7 +216,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Freezer Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Professional freezer repair for upright, chest, and built-in units. Expert diagnosis for thawing, heavy frost accumulation, and failing compressors. Call (913) 585-8044.',
+      'Professional freezer repair for upright, chest, and built-in units. Expert diagnosis for thawing, heavy frost accumulation, and failing compressors. Call (858) 399-8033.',
     intro:
       'Whether you operate a stand-alone chest freezer, an upright food-storage unit, or an integrated under-counter freezer, failure to maintain sub-zero temperatures puts stored goods at immediate risk. HighTech Appliance Repair specializes in resolving freezer cooling breakdowns, frost accumulation, and airflow blockages.',
     componentFocus: [
@@ -302,7 +302,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Washer Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Complete washing machine repair for top-load and front-load models. Solutions for draining failures, violent shaking, leaks, and spin cycle errors. Call (913) 585-8044.',
+      'Complete washing machine repair for top-load and front-load models. Solutions for draining failures, violent shaking, leaks, and spin cycle errors. Call (858) 399-8033.',
     intro:
       'A broken washing machine disrupts daily household routines. From drainage pump clogs and unyielding spin cycles to tub suspension wear and water leaks, HighTech Appliance Repair provides systematic troubleshooting to restore quiet, dependable laundry operation.',
     componentFocus: [
@@ -388,7 +388,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Dryer Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Certified dryer repair for gas and electric clothes dryers. Fast fixes for no-heat conditions, tumbling issues, screeching rollers, and thermal fuses. Call (913) 585-8044.',
+      'Certified dryer repair for gas and electric clothes dryers. Fast fixes for no-heat conditions, tumbling issues, screeching rollers, and thermal fuses. Call (858) 399-8033.',
     intro:
       'When clothes come out damp after a full cycle or your dryer produces screeching noises, prompt technical inspection is essential for performance and fire safety. HighTech Appliance Repair diagnoses and repairs both gas burners and electric heating circuits.',
     componentFocus: [
@@ -474,7 +474,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Dishwasher Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Reliable dishwasher repair for built-in and panel-ready dishwashers. Expert fixes for standing water, cloudy dishes, leak errors, and spray arm clogs. Call (913) 585-8044.',
+      'Reliable dishwasher repair for built-in and panel-ready dishwashers. Expert fixes for standing water, cloudy dishes, leak errors, and spray arm clogs. Call (858) 399-8033.',
     intro:
       'A malfunctioning dishwasher leads to messy kitchen counters and wasted time. Modern units rely on balanced water temperature, hydraulic pressure, and electronics. HighTech Appliance Repair provides thorough diagnostic assessments to resolve leaks, poor cleaning results, and cycle stalls.',
     componentFocus: [
@@ -560,7 +560,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Oven Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Expert oven repair for wall ovens, double ovens, and convection units. Precise diagnosis for uneven baking, broken bake elements, and control board faults. Call (913) 585-8044.',
+      'Expert oven repair for wall ovens, double ovens, and convection units. Precise diagnosis for uneven baking, broken bake elements, and control board faults. Call (858) 399-8033.',
     intro:
       'Inconsistent baking temperatures, burnt crusts, or an oven door that refuses to lock indicate component wear. HighTech Appliance Repair diagnoses gas igniters, safety valves, and electric heating elements to guarantee accurate temperature regulation for daily cooking.',
     componentFocus: [
@@ -646,7 +646,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Stove & Range Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Complete stove, cooktop, and range repair for gas and electric models. Expert service for clicking igniters, burner failures, and surface elements. Call (913) 585-8044.',
+      'Complete stove, cooktop, and range repair for gas and electric models. Expert service for clicking igniters, burner failures, and surface elements. Call (858) 399-8033.',
     intro:
       'Whether you cook on an induction glass cooktop or a heavy-duty commercial-style gas range, unresponsive burners and ignition clicks disrupt meal preparation. HighTech Appliance Repair delivers safe, precise repair solutions for high-performance cooking appliances.',
     componentFocus: [
@@ -732,7 +732,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Microwave Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Professional microwave repair for over-the-range and built-in microwave ovens. Safe diagnosis for magnetrons, high-voltage capacitors, and door switches. Call (913) 585-8044.',
+      'Professional microwave repair for over-the-range and built-in microwave ovens. Safe diagnosis for magnetrons, high-voltage capacitors, and door switches. Call (858) 399-8033.',
     intro:
       'Over-the-range and built-in microwave ovens are vital for rapid food preparation and kitchen ventilation. When a unit runs without heating, triggers circuit breakers, or emits buzzing noises, HighTech Appliance Repair provides safe, authorized component diagnostics.',
     componentFocus: [
@@ -817,7 +817,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Ice Maker Repair & Diagnostic Service | HighTech Appliance Repair',
     metaDescription:
-      'Specialized ice maker repair for in-refrigerator and under-counter clear ice machines. Quick diagnosis for frozen fill tubes, small cubes, and water leaks. Call (913) 585-8044.',
+      'Specialized ice maker repair for in-refrigerator and under-counter clear ice machines. Quick diagnosis for frozen fill tubes, small cubes, and water leaks. Call (858) 399-8033.',
     intro:
       'From hollow, misshapen cubes to complete ice production stalls, ice maker failures often stem from water pressure imbalances, frozen supply conduits, or failed ejector gears. HighTech Appliance Repair troubleshoots standalone and modular ice makers.',
     componentFocus: [
@@ -900,7 +900,7 @@ export const services: Service[] = [
     ],
     metaTitle: 'Appliance Troubleshooting & Diagnostics | HighTech Appliance Repair',
     metaDescription:
-      'Comprehensive household appliance troubleshooting and mechanical diagnostics. Unbiased repair vs replace advice, electrical testing, and full home appliance assessments. Call (913) 585-8044.',
+      'Comprehensive household appliance troubleshooting and mechanical diagnostics. Unbiased repair vs replace advice, electrical testing, and full home appliance assessments. Call (858) 399-8033.',
     intro:
       'When home appliances exhibit intermittent faults, strange vibrations, burning electrical odors, or recurring circuit trips, an experienced technician provides clarity. HighTech Appliance Repair conducts rigorous diagnostic testing to assess repair viability and restore reliability.',
     componentFocus: [
@@ -989,7 +989,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair Service San Diego CA | HighTech Appliance Repair',
     metaDescription:
-      'Licensed appliance repair service in San Diego CA. HighTech Appliance Repair delivers certified technician dispatch across San Diego County. Call (913) 585-8044.',
+      'Licensed appliance repair service in San Diego CA. HighTech Appliance Repair delivers certified technician dispatch across San Diego County. Call (858) 399-8033.',
   },
   {
     slug: 'chula-vista-ca',
@@ -1029,7 +1029,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair Chula Vista, CA | HighTech Appliance Repair',
     metaDescription:
-      'Appliance repair in Chula Vista CA. Fast service for refrigerators, washers, dryers, and ovens across Otay Ranch, Eastlake, and West Chula Vista. Call (913) 585-8044.',
+      'Appliance repair in Chula Vista CA. Fast service for refrigerators, washers, dryers, and ovens across Otay Ranch, Eastlake, and West Chula Vista. Call (858) 399-8033.',
   },
   {
     slug: 'la-mesa-ca',
@@ -1068,7 +1068,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair La Mesa, CA | HighTech Appliance Repair',
     metaDescription:
-      'Dependable appliance repair in La Mesa CA. Troubleshooting refrigerators, ovens, washers, and dryers across The Village, Mount Helix, and Grossmont. Call (913) 585-8044.',
+      'Dependable appliance repair in La Mesa CA. Troubleshooting refrigerators, ovens, washers, and dryers across The Village, Mount Helix, and Grossmont. Call (858) 399-8033.',
   },
   {
     slug: 'el-cajon-ca',
@@ -1107,7 +1107,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair El Cajon, CA | HighTech Appliance Repair',
     metaDescription:
-      'Expert appliance repair in El Cajon CA. Fast same-day service for refrigerators, freezers, dryers, and ovens across Fletcher Hills and Bostonia. Call (913) 585-8044.',
+      'Expert appliance repair in El Cajon CA. Fast same-day service for refrigerators, freezers, dryers, and ovens across Fletcher Hills and Bostonia. Call (858) 399-8033.',
   },
   {
     slug: 'santee-ca',
@@ -1146,7 +1146,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair Santee, CA | HighTech Appliance Repair',
     metaDescription:
-      'Professional appliance repair in Santee CA. Fast fixes for washers, dryers, refrigerators, and dishwashers across Carlton Hills and River Walk. Call (913) 585-8044.',
+      'Professional appliance repair in Santee CA. Fast fixes for washers, dryers, refrigerators, and dishwashers across Carlton Hills and River Walk. Call (858) 399-8033.',
   },
   {
     slug: 'poway-ca',
@@ -1185,7 +1185,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair Poway, CA | HighTech Appliance Repair',
     metaDescription:
-      'Reliable appliance repair in Poway CA. Certified service for built-in refrigerators, double ovens, cooktops, and washers across Green Valley and High Valley. Call (913) 585-8044.',
+      'Reliable appliance repair in Poway CA. Certified service for built-in refrigerators, double ovens, cooktops, and washers across Green Valley and High Valley. Call (858) 399-8033.',
   },
   {
     slug: 'national-city-ca',
@@ -1224,7 +1224,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair National City, CA | HighTech Appliance Repair',
     metaDescription:
-      'Prompt appliance repair in National City CA. Trusted troubleshooting for refrigerators, stoves, washers, and dryers across Lincoln Acres and Old Town. Call (913) 585-8044.',
+      'Prompt appliance repair in National City CA. Trusted troubleshooting for refrigerators, stoves, washers, and dryers across Lincoln Acres and Old Town. Call (858) 399-8033.',
   },
   {
     slug: 'la-jolla-ca',
@@ -1264,7 +1264,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair La Jolla, CA | HighTech Appliance Repair',
     metaDescription:
-      'Premier appliance repair in La Jolla CA. Expert technicians for luxury built-in refrigerators, wine coolers, dishwashers, and ovens across Bird Rock and The Village. Call (913) 585-8044.',
+      'Premier appliance repair in La Jolla CA. Expert technicians for luxury built-in refrigerators, wine coolers, dishwashers, and ovens across Bird Rock and The Village. Call (858) 399-8033.',
   },
   {
     slug: 'escondido-ca',
@@ -1303,7 +1303,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair Escondido, CA | HighTech Appliance Repair',
     metaDescription:
-      'Trusted appliance repair in Escondido CA. Fast repairs for refrigerators, freezers, washers, and dryers across Felicita, Hidden Meadows, and Downtown. Call (913) 585-8044.',
+      'Trusted appliance repair in Escondido CA. Fast repairs for refrigerators, freezers, washers, and dryers across Felicita, Hidden Meadows, and Downtown. Call (858) 399-8033.',
   },
   {
     slug: 'encinitas-ca',
@@ -1341,7 +1341,7 @@ export const locations: Location[] = [
     ],
     metaTitle: 'Appliance Repair Encinitas, CA | HighTech Appliance Repair',
     metaDescription:
-      'Expert appliance repair in Encinitas CA. Precision service for refrigerators, dishwashers, and washers across Leucadia, Cardiff, and Olivenhain. Call (913) 585-8044.',
+      'Expert appliance repair in Encinitas CA. Precision service for refrigerators, dishwashers, and washers across Leucadia, Cardiff, and Olivenhain. Call (858) 399-8033.',
   },
 ];
 
