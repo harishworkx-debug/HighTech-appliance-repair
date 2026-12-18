@@ -85,6 +85,11 @@ export function Footer() {
               </Link>
             </li>
             <li>
+              <Link to="/locations" className="hover:text-sky-400">
+                Locations Directory
+              </Link>
+            </li>
+            <li>
               <Link to="/about" className="hover:text-sky-400">
                 About Our Technicians
               </Link>

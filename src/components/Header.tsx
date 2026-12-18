@@ -249,6 +249,12 @@ export function Header() {
           </div>
 
           <Link
+            to="/locations"
+            className="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white"
+          >
+            Locations
+          </Link>
+          <Link
             to="/guides"
             className="rounded-lg px-3 py-2 text-sm font-medium text-slate-300 transition-colors hover:bg-white/5 hover:text-white"
           >
@@ -388,6 +394,12 @@ export function Header() {
               )}
             </div>
 
+            <Link
+              to="/locations"
+              className="rounded-xl px-3.5 py-2.5 text-base font-medium text-slate-200 hover:bg-white/5"
+            >
+              Locations Directory
+            </Link>
             <Link
               to="/guides"
               className="rounded-xl px-3.5 py-2.5 text-base font-medium text-slate-200 hover:bg-white/5"

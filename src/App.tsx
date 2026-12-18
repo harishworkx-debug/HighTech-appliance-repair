@@ -9,6 +9,8 @@ import About from '@/pages/About';
 import Reviews from '@/pages/Reviews';
 import Contact from '@/pages/Contact';
 import Commercial from '@/pages/Commercial';
+import LocationsDirectory from '@/pages/LocationsDirectory';
+import LocationGroup from '@/pages/LocationGroup';
 import DynamicRoute from '@/pages/DynamicRoute';
 import NotFound from '@/pages/NotFound';
 
@@ -28,6 +30,8 @@ const router = createBrowserRouter([
       { path: 'reviews', element: <Reviews /> },
       { path: 'contact', element: <Contact /> },
       { path: 'commercial-appliance-repair-san-diego', element: <Commercial /> },
+      { path: 'locations', element: <LocationsDirectory /> },
+      { path: 'locations/:group', element: <LocationGroup /> },
       { path: ':slug', element: <DynamicRoute /> },
       { path: '*', element: <NotFound /> },
     ],
