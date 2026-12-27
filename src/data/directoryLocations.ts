@@ -113,6 +113,40 @@ const RAW_SUBDOMAINS: string[] = [
   'front-royal-virginia', 'strasburg-virginia', 'luray-virginia', 'ashland-virginia', 'abingdon-virginia',
   'ranson-west-virginia', 'charles-town-west-virginia', 'shepherdstown-west-virginia', 'elkins-west-virginia', 'lewisburg-west-virginia',
   'buckhannon-west-virginia',
+  'marfa-texas', 'van-horn-texas', 'crane-texas', 'sonora-texas', 'junction-texas',
+  'mason-texas', 'llano-texas', 'johnson-city-texas', 'blanco-texas', 'wimberley-texas',
+  'luling-texas', 'shiner-texas', 'hallettsville-texas', 'la-grange-texas', 'giddings-texas',
+  'caldwell-texas', 'hearne-texas', 'madisonville-texas', 'rusk-texas', 'center-texas',
+  'san-augustine-texas', 'woodville-texas', 'livingston-texas', 'columbus-texas', 'schulenburg-texas',
+  'goliad-texas', 'refugio-texas', 'port-aransas-texas', 'brady-texas', 'coleman-texas',
+  'ballinger-texas', 'breckenridge-texas', 'bowie-texas', 'childress-texas', 'moab-utah',
+  'kanab-utah', 'springdale-utah', 'escalante-utah', 'fillmore-utah', 'delta-utah',
+  'manti-utah', 'ephraim-utah', 'gunnison-utah', 'helper-utah', 'green-river-utah',
+  'blanding-utah', 'monticello-utah', 'kamas-utah', 'coalville-utah', 'morgan-utah',
+  'beaver-utah', 'parowan-utah', 'panguitch-utah', 'garden-city-utah', 'stowe-vermont',
+  'woodstock-vermont', 'manchester-vermont', 'vergennes-vermont', 'waterbury-vermont', 'brandon-vermont',
+  'castleton-vermont', 'fair-haven-vermont', 'poultney-vermont', 'ludlow-vermont', 'chester-vermont',
+  'windsor-vermont', 'randolph-vermont', 'bradford-vermont', 'norwich-vermont', 'bristol-vermont',
+  'hardwick-vermont', 'newport-vermont', 'wilmington-vermont', 'waitsfield-vermont', 'covington-virginia',
+  'clifton-forge-virginia', 'norton-virginia', 'big-stone-gap-virginia', 'wise-virginia', 'marion-virginia',
+  'hillsville-virginia', 'rocky-mount-virginia', 'south-hill-virginia', 'emporia-virginia', 'blackstone-virginia',
+  'altavista-virginia', 'appomattox-virginia', 'orange-virginia', 'woodstock-virginia', 'berryville-virginia',
+  'chincoteague-virginia', 'cape-charles-virginia', 'tappahannock-virginia', 'leavenworth-washington', 'winthrop-washington',
+  'chelan-washington', 'cashmere-washington', 'cle-elum-washington', 'friday-harbor-washington', 'la-conner-washington',
+  'blaine-washington', 'forks-washington', 'westport-washington', 'raymond-washington', 'long-beach-washington',
+  'white-salmon-washington', 'goldendale-washington', 'dayton-washington', 'colfax-washington', 'colville-washington',
+  'omak-washington', 'elma-washington', 'montesano-washington', 'harpers-ferry-west-virginia', 'keyser-west-virginia',
+  'romney-west-virginia', 'moorefield-west-virginia', 'petersburg-west-virginia', 'weston-west-virginia', 'philippi-west-virginia',
+  'grafton-west-virginia', 'white-sulphur-springs-west-virginia', 'hinton-west-virginia', 'princeton-west-virginia', 'welch-west-virginia',
+  'fayetteville-west-virginia', 'summersville-west-virginia', 'ripley-west-virginia', 'point-pleasant-west-virginia', 'new-martinsville-west-virginia',
+  'bayfield-wisconsin', 'washburn-wisconsin', 'hayward-wisconsin', 'spooner-wisconsin', 'eagle-river-wisconsin',
+  'tomahawk-wisconsin', 'park-falls-wisconsin', 'medford-wisconsin', 'black-river-falls-wisconsin', 'viroqua-wisconsin',
+  'prairie-du-chien-wisconsin', 'lancaster-wisconsin', 'dodgeville-wisconsin', 'mineral-point-wisconsin', 'new-glarus-wisconsin',
+  'wisconsin-dells-wisconsin', 'berlin-wisconsin', 'clintonville-wisconsin', 'richland-center-wisconsin', 'mauston-wisconsin',
+  'worland-wyoming', 'buffalo-wyoming', 'newcastle-wyoming', 'thermopolis-wyoming', 'kemmerer-wyoming',
+  'wheatland-wyoming', 'lovell-wyoming', 'greybull-wyoming', 'basin-wyoming', 'lusk-wyoming',
+  'sundance-wyoming', 'pinedale-wyoming', 'afton-wyoming', 'dubois-wyoming', 'saratoga-wyoming',
+  'lyman-wyoming', 'glenrock-wyoming',
 ];
 
 function formatCityName(slug: string): string {
@@ -122,7 +156,7 @@ function formatCityName(slug: string): string {
     .join(' ');
 }
 
-const ALL_DIRECTORY_CITIES: DirectoryCity[] = RAW_SUBDOMAINS.map((slug) => ({
+const ALL_DIRECTORY_CITIES: DirectoryCity[] = Array.from(new Set(RAW_SUBDOMAINS)).map((slug) => ({
   slug,
   name: formatCityName(slug),
   url: `https://${slug}.refrigeratorrepair.pro/`,
